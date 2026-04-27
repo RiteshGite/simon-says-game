@@ -29,3 +29,5 @@ A fun browser-based implementation of the **classic Simon Says memory game** usi
 - **HTML** – Structure  
 - **CSS** – Styling and Animations
 - **JavaScript** – Game logic and interactions 
+
+## issue fix by mahesh gite 
